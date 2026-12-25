@@ -1,0 +1,9 @@
+# build output
+dist/
+bin/
+obj/
+*.log
+
+# test files and caches, made by the tests
+tests/data/
+.tmp/
